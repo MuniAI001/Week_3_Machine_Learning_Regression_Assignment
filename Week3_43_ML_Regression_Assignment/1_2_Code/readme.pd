@@ -1,0 +1,3 @@
+Installtions required:
+pip install pandas
+pip install -U scikit-learn

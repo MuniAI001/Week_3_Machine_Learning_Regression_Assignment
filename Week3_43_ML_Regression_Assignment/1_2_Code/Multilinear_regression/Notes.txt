@@ -1,0 +1,8 @@
+Multi leanier regression is same as SLR. only we will have more than one input.
+
+So we need to replace the nominal column into extention column using one hot encoder
+    using pandas funcion get dummy.
+
+In this example, we are going to extend the column for states as it is nominal data.
+    out of 3 states column, we drop one column as 001 or 00 will consider the 3rd state.
+    
